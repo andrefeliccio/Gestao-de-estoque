@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sistema-de-gestao-de-estoque/static/css/main.d64424cb.css",
+    "main.js": "/Sistema-de-gestao-de-estoque/static/js/main.0d835e06.js",
+    "static/js/453.304a24be.chunk.js": "/Sistema-de-gestao-de-estoque/static/js/453.304a24be.chunk.js",
+    "index.html": "/Sistema-de-gestao-de-estoque/index.html",
+    "main.d64424cb.css.map": "/Sistema-de-gestao-de-estoque/static/css/main.d64424cb.css.map",
+    "main.0d835e06.js.map": "/Sistema-de-gestao-de-estoque/static/js/main.0d835e06.js.map",
+    "453.304a24be.chunk.js.map": "/Sistema-de-gestao-de-estoque/static/js/453.304a24be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d64424cb.css",
+    "static/js/main.0d835e06.js"
+  ]
+}
